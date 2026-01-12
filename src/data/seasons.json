@@ -1,0 +1,30 @@
+[
+    {
+        "id": "odi-2025",
+        "name": "RSL One Day International – 2025",
+        "status": "Ongoing",
+        "highlights": [
+            {
+                "label": "ODI Super League",
+                "value": "Ongoing"
+            },
+            {
+                "label": "ODI League 2",
+                "value": "Upcoming"
+            },
+            {
+                "label": "Challenge League",
+                "value": "Completed"
+            },
+            {
+                "label": "ODI WC Qualifiers",
+                "value": "Upcoming"
+            },
+            {
+                "label": "ODI World Cup",
+                "value": "Grand Final 2025"
+            }
+        ],
+        "description": "A consolidated season focusing on the roadmap to the ODI World Cup. Featuring the structured tiers of RSL international competition."
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "id": "asia-cup",
+        "name": "RSL Asia Cup",
+        "status": "Ongoing"
+    },
+    {
+        "id": "ecc",
+        "name": "RSL European Cricket Championship",
+        "status": "Ongoing"
+    },
+    {
+        "id": "acc",
+        "name": "RSL American Cricket Championship",
+        "status": "Ongoing"
+    },
+    {
+        "id": "anc",
+        "name": "RSL African Nations Cup",
+        "status": "Ongoing"
+    },
+    {
+        "id": "eapc",
+        "name": "RSL East Asian Pacific Championship",
+        "status": "Ongoing"
+    }
+]

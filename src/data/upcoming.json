@@ -1,0 +1,27 @@
+[
+    {
+        "id": "t20wc-qual",
+        "name": "RSL T20 WC Qualifiers",
+        "details": "Path to the next T20 World Cup."
+    },
+    {
+        "id": "t20wc",
+        "name": "RSL T20 World Cup",
+        "details": "The ultimate T20 showdown."
+    },
+    {
+        "id": "wtc",
+        "name": "RSL World Test Championship",
+        "details": "World Test Championship battle."
+    },
+    {
+        "id": "ipl-2025",
+        "name": "RSL IPL 2025",
+        "details": "The return of the premier franchise league."
+    },
+    {
+        "id": "ipl-2026",
+        "name": "RSL IPL 2026",
+        "details": "Future season planning."
+    }
+]

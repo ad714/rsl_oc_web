@@ -1,0 +1,290 @@
+[
+    {
+        "id": "maiden",
+        "tournament": "RSL MAIDEN EDITION",
+        "year": "2021",
+        "winner": "SPIDER 360",
+        "winnerCaptain": "ATHULNATH",
+        "runnerUp": "SOUTHSIDE SERPENTS",
+        "runnerUpCaptain": "ATHUL DQ"
+    },
+    {
+        "id": "t20wc-2021",
+        "tournament": "RSL T20 WC",
+        "year": "2021",
+        "winner": "Uganda",
+        "winnerCaptain": "HANAN",
+        "runnerUp": "Namibia",
+        "runnerUpCaptain": "SINAN"
+    },
+    {
+        "id": "ipl-2021",
+        "tournament": "RSL~IPL",
+        "year": "2021",
+        "winner": "CSK",
+        "winnerCaptain": "ANCHU MHD",
+        "runnerUp": "DC",
+        "runnerUpCaptain": "ADITHYAN"
+    },
+    {
+        "id": "bbl-2021",
+        "tournament": "RSL~BBL",
+        "year": "2021",
+        "winner": "SCORECHERS",
+        "winnerCaptain": "SIJO",
+        "runnerUp": "HEATS",
+        "runnerUpCaptain": "SHAN MADRIDSTA"
+    },
+    {
+        "id": "msl-2021",
+        "tournament": "RSL~MSL",
+        "year": "2021",
+        "winner": "DURBAN HEATS",
+        "winnerCaptain": "AKSHAY",
+        "runnerUp": "CAPE TOWN BLITZ",
+        "runnerUpCaptain": "MUSTHAFA"
+    },
+    {
+        "id": "supersmash-2021",
+        "tournament": "RSL~SUPERSMASH",
+        "year": "2021",
+        "winner": "CENTRAL STAGS",
+        "winnerCaptain": "VIVEK",
+        "runnerUp": "WELLINGTON FIREBIRDS",
+        "runnerUpCaptain": "EMIL"
+    },
+    {
+        "id": "lpl-2021",
+        "tournament": "RSL~LPL",
+        "year": "2021",
+        "winner": "DAMBULLA VIKINGS",
+        "winnerCaptain": "AJMAL",
+        "runnerUp": "GALLE GLADIATORS",
+        "runnerUpCaptain": "KANNAN"
+    },
+    {
+        "id": "cpl-2021",
+        "tournament": "RSL~CPL",
+        "year": "2021",
+        "winner": "GUYANA AW",
+        "winnerCaptain": "ASIF CLIMAX",
+        "runnerUp": "TRINBAGO KR",
+        "runnerUpCaptain": "ATHUL MAXI"
+    },
+    {
+        "id": "psl-2021",
+        "tournament": "RSL~PSL",
+        "year": "2021",
+        "winner": "PESHWAR ZALMI",
+        "winnerCaptain": "FALAH",
+        "runnerUp": "LAHORE QALANDARS",
+        "runnerUpCaptain": "SHIBIL"
+    },
+    {
+        "id": "the100-2021",
+        "tournament": "RSL THE 100",
+        "year": "2021",
+        "winner": "WELSHFIRE",
+        "winnerCaptain": "VAISHAKH",
+        "runnerUp": "LONDON SPIRIT",
+        "runnerUpCaptain": "ALIMSHA"
+    },
+    {
+        "id": "clt20-2021",
+        "tournament": "RSL~CLT20",
+        "year": "2021",
+        "winner": "GUYANA AW",
+        "winnerCaptain": "ASIF",
+        "runnerUp": "SCORECHERS",
+        "runnerUpCaptain": "SIJO"
+    },
+    {
+        "id": "the100-2021-ko",
+        "tournament": "RSL THE 100 (KO)",
+        "year": "2021",
+        "winner": "WELSHFIRE",
+        "winnerCaptain": "VAISHAKH",
+        "runnerUp": "LONDON SPIRIT",
+        "runnerUpCaptain": "ALIMSHA"
+    },
+    {
+        "id": "ipl-2022",
+        "tournament": "RSL IPL",
+        "year": "2022",
+        "winner": "CSK",
+        "winnerCaptain": "AJWAD",
+        "runnerUp": "PBKS",
+        "runnerUpCaptain": "EMIL"
+    },
+    {
+        "id": "the100-2022",
+        "tournament": "RSL THE 100",
+        "year": "2022",
+        "winner": "N SUPERCHARGERS",
+        "winnerCaptain": "ABHIRAM",
+        "runnerUp": "LONDON SPIRIT",
+        "runnerUpCaptain": "ANCHU MHD"
+    },
+    {
+        "id": "t20shield-2022-23",
+        "tournament": "RSL T20 SHIELD",
+        "year": "2022-23",
+        "winner": "ENGLAND",
+        "winnerCaptain": "SREERAJ RAINA",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "t20associates-2023",
+        "tournament": "RSL-T20 ASSOCIATES",
+        "year": "2023",
+        "winner": "USA",
+        "winnerCaptain": "CHAPPY",
+        "runnerUp": "OMAN",
+        "runnerUpCaptain": "RENJU"
+    },
+    {
+        "id": "wtc-2023",
+        "tournament": "RSL W. TEST. C",
+        "year": "2023",
+        "winner": "PAKISTAN",
+        "winnerCaptain": "ATHULNATH",
+        "runnerUp": "BANGLADESH",
+        "runnerUpCaptain": "ASWIN"
+    },
+    {
+        "id": "t20wc-2023",
+        "tournament": "RSL T20 WC",
+        "year": "2023",
+        "winner": "SRILANKA",
+        "winnerCaptain": "RIJO DQ",
+        "runnerUp": "AUSTRALIA",
+        "runnerUpCaptain": "SURAJ"
+    },
+    {
+        "id": "odicl-2023",
+        "tournament": "RSL ODI CHALLENGE LEAGUE (Tier-3)",
+        "year": "2023",
+        "winner": "UGANDA",
+        "winnerCaptain": "AALA",
+        "runnerUp": "BERMUDA",
+        "runnerUpCaptain": "MUSTHAFA"
+    },
+    {
+        "id": "odil2-2023",
+        "tournament": "RSL ODI LEAGUE-2 (Tier-2)",
+        "year": "2023",
+        "winner": "CANADA",
+        "winnerCaptain": "SHAHABAZ",
+        "runnerUp": "NAMIBIA",
+        "runnerUpCaptain": "ABHILASH PA"
+    },
+    {
+        "id": "odisl-2023",
+        "tournament": "RSL ODI SUPER LEAGUE",
+        "year": "2023",
+        "winner": "PAKISTAN",
+        "winnerCaptain": "ATHULNATH",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "ct-2023",
+        "tournament": "RSL CHAMPIONS TROPHY ODI",
+        "year": "2023",
+        "winner": "SRILANKA",
+        "winnerCaptain": "SERU YUVI",
+        "runnerUp": "USA",
+        "runnerUpCaptain": "CHAPPY"
+    },
+    {
+        "id": "odiwc-2023",
+        "tournament": "RSL ODI WC",
+        "year": "2023",
+        "winner": "USA",
+        "winnerCaptain": "CHAPPY",
+        "runnerUp": "SOUTH AFRICA",
+        "runnerUpCaptain": "ANCHU MHD"
+    },
+    {
+        "id": "t20inv-2023",
+        "tournament": "RSL-3 TEAM INVITATIONAL T20",
+        "year": "2023",
+        "winner": "BANGLADESH",
+        "winnerCaptain": "ASWIN",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "ipl-2023",
+        "tournament": "RSL IPL",
+        "year": "2023",
+        "winner": "MUMBAI",
+        "winnerCaptain": "ABHIRAM",
+        "runnerUp": "TITANS",
+        "runnerUpCaptain": "SERU YUVI"
+    },
+    {
+        "id": "anniv-2023",
+        "tournament": "RSL THIRD ANNIVERSARY",
+        "year": "2023",
+        "winner": "KOKSAL KILLERS",
+        "winnerCaptain": "ALIMSHA",
+        "runnerUp": "USA",
+        "runnerUpCaptain": "CHAPPY"
+    },
+    {
+        "id": "vitality-2025",
+        "tournament": "RSL VITALITY BLAST",
+        "year": "2025",
+        "winner": "LEICESTERSHIRE FOXES",
+        "winnerCaptain": "SUHYL",
+        "runnerUp": "WORCESTERSHIRE RAPIDS",
+        "runnerUpCaptain": "SIYAD SIYA"
+    },
+    {
+        "id": "odisl-2025",
+        "tournament": "ODI SUPER LEAGUE",
+        "year": "2025",
+        "winner": "BANGLADESH",
+        "winnerCaptain": "ASWIN MSD",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "odil2-2025",
+        "tournament": "ODI LEAGUE -2",
+        "year": "2025",
+        "winner": "INDIA",
+        "winnerCaptain": "ABHIRAM",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "cl-2025",
+        "tournament": "CHALLENGE LEAGUE",
+        "year": "2025",
+        "winner": "ENGLAND",
+        "winnerCaptain": "SREERAJ",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "wcq-2025",
+        "tournament": "ODI WC QUALIFIERS",
+        "year": "2025",
+        "winner": "KENYA",
+        "winnerCaptain": "ANEESH BABU KONNI",
+        "runnerUp": "N/A",
+        "runnerUpCaptain": "N/A"
+    },
+    {
+        "id": "odiwc-2025",
+        "tournament": "ODI WORLD CUP",
+        "year": "2025",
+        "winner": "OMAN",
+        "winnerCaptain": "AJWAD",
+        "runnerUp": "SRI LANKA",
+        "runnerUpCaptain": "SERU YUVI"
+    }
+]

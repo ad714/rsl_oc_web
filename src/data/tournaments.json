@@ -1,0 +1,154 @@
+[
+    {
+        "id": "odi-wc",
+        "name": "ODI World Cup",
+        "type": "International",
+        "description": "The pinnacle of One Day International cricket, featuring the best nations competing for the ultimate prize.",
+        "formats": [
+            "ODI"
+        ],
+        "years": [
+            "2019",
+            "2023"
+        ]
+    },
+    {
+        "id": "t20-wc",
+        "name": "T20 World Cup",
+        "type": "International",
+        "description": "The fast-paced spectacle of T20 cricket where the world's best smashers collide.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2021",
+            "2022",
+            "2024"
+        ]
+    },
+    {
+        "id": "asia-cup",
+        "name": "Asia Cup",
+        "type": "International",
+        "description": "Bringing together the powerhouses of Asia in a fierce battle for continental supremacy.",
+        "formats": [
+            "ODI",
+            "T20"
+        ],
+        "years": [
+            "2022",
+            "2023"
+        ]
+    },
+    {
+        "id": "champions-trophy",
+        "name": "Champions Trophy",
+        "type": "International",
+        "description": "Direct competition between top-ranked nations for trophy prestige.",
+        "formats": [
+            "ODI"
+        ],
+        "years": [
+            "2023"
+        ]
+    },
+    {
+        "id": "wtc",
+        "name": "World Test Championship",
+        "type": "International",
+        "description": "The ultimate test of endurance and skill in the longest format of the game.",
+        "formats": [
+            "Test"
+        ],
+        "years": [
+            "2023"
+        ]
+    },
+    {
+        "id": "ipl",
+        "name": "RSL IPL",
+        "type": "League",
+        "description": "The premier franchise league in the RSL-OC ecosystem.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2024",
+            "2025"
+        ]
+    },
+    {
+        "id": "bbl",
+        "name": "RSL BBL",
+        "type": "League",
+        "description": "High-octane T20 action from the Australian-inspired league.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2024"
+        ]
+    },
+    {
+        "id": "cpl",
+        "name": "RSL CPL",
+        "type": "League",
+        "description": "Caribbean-style T20 matches with vibrant community energy.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2021",
+            "2024"
+        ]
+    },
+    {
+        "id": "psl",
+        "name": "RSL PSL",
+        "type": "League",
+        "description": "Fierce competition and tactical cricket in the Pakistan-themed league.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2021"
+        ]
+    },
+    {
+        "id": "lpl",
+        "name": "RSL LPL",
+        "type": "League",
+        "description": "Spin-friendly battles and island challenges.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2021"
+        ]
+    },
+    {
+        "id": "the-hundred",
+        "name": "RSL The Hundred",
+        "type": "League",
+        "description": "Innovative 100-ball format designed for speed and excitement.",
+        "formats": [
+            "100-Ball"
+        ],
+        "years": [
+            "2021",
+            "2022"
+        ]
+    },
+    {
+        "id": "vitality-blast",
+        "name": "RSL Vitality Blast",
+        "type": "League",
+        "description": "Fast-paced T20 action from the English domestic circuit.",
+        "formats": [
+            "T20"
+        ],
+        "years": [
+            "2025"
+        ]
+    }
+]

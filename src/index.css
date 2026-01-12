@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-base: #0B1120;
+  --color-navy-light: #1E293B;
+  --color-royal-blue: #1E40AF;
+
+  /* RSL Sunset Palette */
+  --color-rsl-magenta: #E11D48;
+  --color-rsl-orange: #F59E0B;
+  --color-rsl-yellow: #FBBF24;
+
+  /* Functional Aliases */
+  --color-accent-primary: #E11D48;
+  --color-accent-secondary: #F59E0B;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-black: 900;
+}
+
+@layer base {
+  body {
+    background-color: #020617;
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 900;
+    letter-spacing: -0.05em;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1.5rem;
+    overflow: hidden;
+  }
+
+  .brand-gradient {
+    background: linear-gradient(to top right, #E11D48, #F59E0B);
+  }
+
+  .premium-gradient {
+    background: linear-gradient(to bottom right, #0B1120, #1E293B, #0B1120);
+  }
+
+  .brand-glow {
+    box-shadow: 0 0 20px rgba(225, 29, 72, 0.15);
+  }
+
+  .text-glow {
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+#root {
+  width: 100%;
+}
