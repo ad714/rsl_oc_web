@@ -100,7 +100,7 @@ const HonoursBoardPage = () => {
                                                 }`}
                                         >
                                             <div className="flex-1 w-full">
-                                                <div className="glass-card group hover:border-rsl-magenta/50 transition-all p-10 relative overflow-hidden">
+                                                <div className="glass-card card-hover-glow group transition-all p-10 relative overflow-hidden">
                                                     <div className="absolute -right-12 -top-12 w-48 h-48 bg-rsl-magenta/5 rounded-full blur-3xl group-hover:bg-rsl-magenta/10 transition-all" />
 
                                                     <div className="flex items-start justify-between mb-8">

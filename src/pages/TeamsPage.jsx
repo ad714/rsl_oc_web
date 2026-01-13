@@ -26,7 +26,7 @@ const TeamsPage = () => {
                         const TileContent = (
                             <div
                                 key={team.name}
-                                className="glass-card group p-8 flex flex-col items-center justify-center text-center transition-all cursor-pointer hover:bg-white/10 hover:border-rsl-magenta/30 group relative overflow-hidden h-full"
+                                className="glass-card card-hover-glow group p-8 flex flex-col items-center justify-center text-center transition-all cursor-pointer hover:bg-white/10 group relative overflow-hidden h-full"
                             >
                                 {/* Subtle background glow */}
                                 <div className="absolute inset-0 bg-gradient-to-b from-rsl-magenta/0 to-rsl-magenta/5 opacity-0 group-hover:opacity-100 transition-opacity" />

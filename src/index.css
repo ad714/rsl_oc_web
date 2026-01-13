@@ -9,10 +9,12 @@
   --color-rsl-magenta: #E11D48;
   --color-rsl-orange: #F59E0B;
   --color-rsl-yellow: #FBBF24;
+  --color-rsl-cyan: #00d4ff;
 
   /* Functional Aliases */
   --color-accent-primary: #E11D48;
   --color-accent-secondary: #F59E0B;
+  --color-accent-tertiary: #00d4ff;
 
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-black: 900;
@@ -33,7 +35,9 @@
   h5,
   h6 {
     font-weight: 900;
-    letter-spacing: -0.05em;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
   }
 }
 
@@ -60,6 +64,34 @@
 
   .text-glow {
     filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
+  }
+
+  /* Neon Glow Effects - Inspired by BBL/SA20 */
+  .neon-glow-magenta {
+    box-shadow: 0 0 15px rgba(225, 29, 72, 0.4), 0 0 30px rgba(225, 29, 72, 0.2);
+  }
+
+  .neon-glow-cyan {
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4), 0 0 30px rgba(0, 212, 255, 0.2);
+  }
+
+  .neon-glow-orange {
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.4), 0 0 30px rgba(245, 158, 11, 0.2);
+  }
+
+  /* Card with hover glow */
+  .card-hover-glow {
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .card-hover-glow:hover {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    border-color: rgba(0, 212, 255, 0.3);
+  }
+
+  /* Slanted section divider */
+  .slanted-divider {
+    clip-path: polygon(0 0, 100% 5%, 100% 100%, 0 95%);
   }
 }
 

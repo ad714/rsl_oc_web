@@ -38,7 +38,7 @@ const TournamentsPage = () => {
                                     .map((tournament) => (
                                         <div
                                             key={tournament.id}
-                                            className="glass-card group p-10 relative overflow-hidden transition-all hover:bg-white/10 hover:border-rsl-magenta/30 cursor-pointer"
+                                            className="glass-card card-hover-glow group p-10 relative overflow-hidden transition-all hover:bg-white/10 cursor-pointer"
                                         >
                                             <div className="absolute top-0 right-0 w-32 h-32 bg-rsl-magenta/5 rounded-full -mr-16 -mt-16 blur-2xl group-hover:bg-rsl-magenta/20 transition-all" />
 

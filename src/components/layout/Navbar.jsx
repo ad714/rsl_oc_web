@@ -30,8 +30,8 @@ const Navbar = () => {
                             <Link
                                 key={link.path}
                                 to={link.path}
-                                className={`flex items-center space-x-2 px-4 py-2 rounded-xl text-sm font-bold transition-all ${location.pathname === link.path
-                                    ? 'bg-rsl-magenta/10 text-rsl-magenta shadow-[inset_0_0_10px_rgba(225,29,72,0.1)]'
+                                className={`flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all ${location.pathname === link.path
+                                    ? 'bg-rsl-magenta/10 text-rsl-magenta shadow-[inset_0_0_10px_rgba(225,29,72,0.1)] border-b-2 border-rsl-cyan'
                                     : 'text-slate-400 hover:text-white hover:bg-white/5'
                                     }`}
                             >

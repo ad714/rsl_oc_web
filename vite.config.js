@@ -11,6 +11,11 @@ export default defineConfig({
     server: {
         port: 5174,
         host: true,
-        allowedHosts: ['ernie-worked-fitfully.ngrok-free.dev']
+        allowedHosts: ['ernie-worked-fitfully.ngrok-free.dev'],
+        watch: {
+            usePolling: true,
+            interval: 100
+        },
+        hmr: true
     }
 })

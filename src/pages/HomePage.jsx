@@ -42,10 +42,10 @@ const HomePage = () => {
                     </p>
 
                     <div className="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6">
-                        <Link to="/tournaments" className="px-10 py-5 brand-gradient text-white rounded-2xl font-black uppercase tracking-widest text-sm shadow-[0_5px_15px_rgba(225,29,72,0.2)] transition-all transform hover:-translate-y-1">
+                        <Link to="/tournaments" className="px-10 py-4 brand-gradient text-white rounded-full font-black uppercase tracking-widest text-sm shadow-[0_5px_15px_rgba(225,29,72,0.3)] transition-all transform hover:-translate-y-1 hover:neon-glow-magenta">
                             Explore Tournaments
                         </Link>
-                        <Link to="/teams" className="px-10 py-5 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white rounded-2xl font-black uppercase tracking-widest text-sm border border-white/10 transition-all transform hover:-translate-y-1">
+                        <Link to="/teams" className="px-10 py-4 bg-transparent border-2 border-white/30 hover:border-rsl-cyan hover:bg-rsl-cyan/10 backdrop-blur-md text-white rounded-full font-black uppercase tracking-widest text-sm transition-all transform hover:-translate-y-1">
                             View International Teams
                         </Link>
                     </div>
@@ -65,7 +65,7 @@ const HomePage = () => {
                         { label: 'Global Reach', value: '35', sub: 'International Teams', icon: <Globe size={24} />, color: 'rsl-orange' },
                         { label: 'Coming Soon', value: '---', sub: 'Future Stat', icon: <Zap size={24} />, color: 'emerald' }
                     ].map((stat, i) => (
-                        <div key={i} className="glass-card group hover:border-rsl-magenta/50 transition-all p-8">
+                        <div key={i} className="glass-card card-hover-glow group transition-all p-8">
                             <div className="flex items-center space-x-4 mb-6">
                                 <div className={`p-4 bg-white/5 rounded-2xl text-white group-hover:scale-110 transition-transform`}>
                                     {stat.icon}
